@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+mathfun/__init__.py
+mathfun/calc.py
+mathfun.egg-info/PKG-INFO
+mathfun.egg-info/SOURCES.txt
+mathfun.egg-info/dependency_links.txt
+mathfun.egg-info/requires.txt
+mathfun.egg-info/top_level.txt
+tests/test_calc.py
